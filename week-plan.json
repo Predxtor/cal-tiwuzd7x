@@ -1,0 +1,21 @@
+{
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "made": "2026-11-29",
+ "blocks": [
+  {"date": "2026-11-30", "start": "11:30", "end": "13:00", "title": "Dev Psych: question, readings, studies",
+   "note": "Essay due Thu 4pm.\n1. Read the three essay questions and pick the one you like most (5 min)\n2. Open the matching seminar page and note its two essential readings (5 min)\n3. Read the first essential reading: abstract, then conclusion (15 min)\n4. Read the second essential reading the same way (15 min)\n5. Write your one-sentence answer to the question (5 min)\n6. Find 2 more studies on the reading list, one for and one against (25 min)"},
+  {"date": "2026-11-30", "start": "14:00", "end": "15:00", "title": "Dev Psych: plan and intro",
+   "note": "1. Bullet-point plan: intro, 3 points with evidence, conclusion (20 min)\n2. Write the intro, about 150 words (20 min)"},
+  {"date": "2026-12-01", "start": "11:30", "end": "13:00", "title": "Dev Psych: write the three points",
+   "note": "1. Write point 1, about 350 words (25 min)\n2. Write point 2, about 350 words (25 min)\n3. Write point 3, about 350 words (25 min)\nRough is fine. You tidy tomorrow."},
+  {"date": "2026-12-01", "start": "14:00", "end": "15:00", "title": "Dev Psych: conclusion and references",
+   "note": "Write the conclusion and reference list (25 min). Then do your 15 minute prep task in the hub."},
+  {"date": "2026-12-02", "start": "11:15", "end": "12:45", "title": "Dev Psych: read through and submit",
+   "note": "Moved earlier so you have a break before 1pm.\nRead it out loud, check the marking criteria and word count (1,500), then submit (20 min). A day early."},
+  {"date": "2026-12-03", "start": "11:30", "end": "13:00", "title": "Stats report: get going",
+   "note": "Dev Psych is due at 4pm today if it isn't in yet.\n1. Open Lab Report Information and read only Coding & Analysis (5 min)\n2. Open the Lab Report project on Posit Cloud and add your candidate number (5 min)\n3. Pick one scenario from the Week 3 lecture and Week 4 skills lab (10 min)\n4. Screen the data and note any exclusions and why (25 min)\n5. Get participant numbers: sample size, age, gender (15 min)"},
+  {"date": "2026-12-04", "start": "11:30", "end": "13:00", "title": "Neuro poster: get going",
+   "note": "1. Find which poster question you were given (5 min)\n2. Download the PowerPoint template and save a copy (3 min)\n3. Look through the annotated example poster (10 min)\n4. Write the background section as bullet points (20 min)\n5. Find 2 primary papers with figures showing the key evidence (25 min)"}
+ ]
+}
