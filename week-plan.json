@@ -3,19 +3,54 @@
  "week_end": "2026-12-13",
  "made": "2026-12-06",
  "blocks": [
-  {"date": "2026-12-07", "start": "11:30", "end": "13:00", "title": "Stats report: data and model 1",
-   "note": "Stats report and poster both due Thu 4pm.\n1. Open Lab Report Information and read only Coding & Analysis (5 min)\n2. Open the Lab Report project on Posit Cloud and add your candidate number (5 min)\n3. Pick one scenario from the Week 3 lecture and Week 4 skills lab (10 min)\n4. Screen the data and note any exclusions and why (25 min)\n5. Get participant numbers: sample size, age, gender (15 min)\n6. Fit model 1 with one predictor (20 min)"},
-  {"date": "2026-12-07", "start": "14:00", "end": "15:00", "title": "Poster: question, template, background",
-   "note": "1. Find which poster question you were given (5 min)\n2. Download the PowerPoint template and save a copy (3 min)\n3. Look through the annotated example poster (10 min)\n4. Write the background section as bullet points (20 min)\n5. Find 2 primary papers with figures showing the key evidence (25 min)"},
-  {"date": "2026-12-08", "start": "11:30", "end": "13:00", "title": "Stats report: model 2 and write-up",
-   "note": "1. Fit model 2 with both predictors (20 min)\n2. Check the assumptions and keep the plots (20 min)\n3. Write the Method and Results in APA style (25 min)"},
-  {"date": "2026-12-08", "start": "14:00", "end": "15:00", "title": "Poster: figure and explanation",
-   "note": "1. Draw your own summary figure (25 min)\n2. Write the detailed explanation (25 min)"},
-  {"date": "2026-12-09", "start": "11:30", "end": "13:00", "title": "Stats report: Intro, Discussion, render",
-   "note": "1. Write the Introduction (25 min)\n2. Write the Discussion and Abstract (25 min)\n3. Render to HTML and check it looks right. Don't submit yet (15 min)"},
-  {"date": "2026-12-09", "start": "14:00", "end": "15:00", "title": "Poster: methods and final cut",
-   "note": "1. Write the methods explainer for one key technique (20 min)\n2. Add figures, legends and references, then cut to 750 words (25 min)"},
-  {"date": "2026-12-10", "start": "11:30", "end": "13:00", "title": "Submit Stats report and poster (4pm)",
-   "note": "1. Quick read of the Stats report, then submit the HTML (15 min)\n2. Quick read of the poster, then submit (15 min)\nBoth due 4pm. Then you're done for the term's deadlines."}
+  {
+   "date": "2026-12-07",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Stats report: data and model 1",
+   "note": "Dev Psych essay, Stats report and poster all due Thu 4pm.\n0. Dev Psych: make the two-word fix, check the italics, submit it now so it's off your plate (10 min)\n1. Open Lab Report Information and read only Coding & Analysis (5 min)\n2. Open the Lab Report project on Posit Cloud and add your candidate number (5 min)\n3. Pick one scenario from the Week 3 lecture and Week 4 skills lab (10 min)\n4. Screen the data and note any exclusions and why (25 min)\n5. Get participant numbers: sample size, age, gender (15 min)\n6. Fit model 1 with one predictor (20 min)"
+  },
+  {
+   "date": "2026-12-07",
+   "start": "14:00",
+   "end": "15:00",
+   "title": "Poster: question, template, background",
+   "note": "1. Find which poster question you were given (5 min)\n2. Download the PowerPoint template and save a copy (3 min)\n3. Look through the annotated example poster (10 min)\n4. Write the background section as bullet points (20 min)\n5. Find 2 primary papers with figures showing the key evidence (25 min)"
+  },
+  {
+   "date": "2026-12-08",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Stats report: model 2 and write-up",
+   "note": "1. Fit model 2 with both predictors (20 min)\n2. Check the assumptions and keep the plots (20 min)\n3. Write the Method and Results in APA style (25 min)"
+  },
+  {
+   "date": "2026-12-08",
+   "start": "14:00",
+   "end": "15:00",
+   "title": "Poster: figure and explanation",
+   "note": "1. Draw your own summary figure (25 min)\n2. Write the detailed explanation (25 min)"
+  },
+  {
+   "date": "2026-12-09",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Stats report: Intro, Discussion, render",
+   "note": "1. Write the Introduction (25 min)\n2. Write the Discussion and Abstract (25 min)\n3. Render to HTML and check it looks right. Don't submit yet (15 min)"
+  },
+  {
+   "date": "2026-12-09",
+   "start": "14:00",
+   "end": "15:00",
+   "title": "Poster: methods and final cut",
+   "note": "1. Write the methods explainer for one key technique (20 min)\n2. Add figures, legends and references, then cut to 750 words (25 min)"
+  },
+  {
+   "date": "2026-12-10",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Submit Stats report and poster (4pm)",
+   "note": "1. Quick read of the Stats report, then submit the HTML (15 min)\n2. Quick read of the poster, then submit (15 min)\nBoth due 4pm. If the Dev Psych essay isn't in yet, submit it too. Then you're done for the term's deadlines."
+  }
  ]
 }
