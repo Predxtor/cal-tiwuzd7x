@@ -1,0 +1,42 @@
+{
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "made": "2026-12-06",
+ "blocks": [
+  {
+   "date": "2026-12-07",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Stats Week 11 prep, report start",
+   "note": "Due this week: the Week 11 Stats worksheet. Stats report and poster now due Thu 17 Dec.\n1. Stats: find your Week 11 practical time in Sussex Direct and put it in your calendar (5 min)\n2. Stats: do the Week 11 tutorial in R so you're ready for the worksheet (25 min)\n3. Stats report: open Lab Report Information and read only Coding & Analysis (5 min)\n4. Stats report: open the Posit Cloud project and add your candidate number (5 min)\n5. Stats report: pick one scenario from the Week 3 lecture and Week 4 skills lab (10 min)\n6. Stats report: screen the data and note any exclusions and why (25 min)"
+  },
+  {
+   "date": "2026-12-08",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Stats report: data and both models",
+   "note": "Go to your Stats practical this week for the Week 11 worksheet.\n1. Get participant numbers: sample size, age, gender (15 min)\n2. Fit model 1 with one predictor (20 min)\n3. Fit model 2 with both predictors (20 min)"
+  },
+  {
+   "date": "2026-12-09",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Stats write-up, poster first look",
+   "note": "1. Stats: check the assumptions and keep the plots (20 min)\n2. Stats: write the Method and Results in APA style (25 min)\n3. Poster: find which question you were given (5 min)\n4. Poster: download the template and save a copy (3 min)\n5. Poster: look through the annotated example (10 min)"
+  },
+  {
+   "date": "2026-12-10",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Poster: background and figure",
+   "note": "1. Write the background section as bullet points (20 min)\n2. Find 2 primary papers with figures showing the key evidence (25 min)\n3. Draw your own summary figure (25 min)"
+  },
+  {
+   "date": "2026-12-11",
+   "start": "11:30",
+   "end": "13:00",
+   "title": "Stats report: Intro and Discussion",
+   "note": "If you missed your practical and emailed the absence, the Week 11 mop-up code comes out this afternoon (open until Sun 11:59pm).\n1. Write the Introduction (25 min)\n2. Write the Discussion and Abstract (25 min)"
+  }
+ ]
+}
