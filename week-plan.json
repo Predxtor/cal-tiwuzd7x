@@ -1,42 +1,21 @@
 {
- "week_start": "2026-12-07",
- "week_end": "2026-12-13",
- "made": "2026-12-06",
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "made": "2026-12-13",
  "blocks": [
-  {
-   "date": "2026-12-07",
-   "start": "11:30",
-   "end": "13:00",
-   "title": "Stats Week 11 prep, report start",
-   "note": "Due this week: the Week 11 Stats worksheet. Stats report and poster now due Thu 17 Dec.\n1. Stats: find your Week 11 practical time in Sussex Direct and put it in your calendar (5 min)\n2. Stats: do the Week 11 tutorial in R so you're ready for the worksheet (25 min)\n3. Stats report: open Lab Report Information and read only Coding & Analysis (5 min)\n4. Stats report: open the Posit Cloud project and add your candidate number (5 min)\n5. Stats report: pick one scenario from the Week 3 lecture and Week 4 skills lab (10 min)\n6. Stats report: screen the data and note any exclusions and why (25 min)"
-  },
-  {
-   "date": "2026-12-08",
-   "start": "11:30",
-   "end": "13:00",
-   "title": "Stats report: data and both models",
-   "note": "Go to your Stats practical this week for the Week 11 worksheet.\n1. Get participant numbers: sample size, age, gender (15 min)\n2. Fit model 1 with one predictor (20 min)\n3. Fit model 2 with both predictors (20 min)"
-  },
-  {
-   "date": "2026-12-09",
-   "start": "11:30",
-   "end": "13:00",
-   "title": "Stats write-up, poster first look",
-   "note": "1. Stats: check the assumptions and keep the plots (20 min)\n2. Stats: write the Method and Results in APA style (25 min)\n3. Poster: find which question you were given (5 min)\n4. Poster: download the template and save a copy (3 min)\n5. Poster: look through the annotated example (10 min)"
-  },
-  {
-   "date": "2026-12-10",
-   "start": "11:30",
-   "end": "13:00",
-   "title": "Poster: background and figure",
-   "note": "1. Write the background section as bullet points (20 min)\n2. Find 2 primary papers with figures showing the key evidence (25 min)\n3. Draw your own summary figure (25 min)"
-  },
-  {
-   "date": "2026-12-11",
-   "start": "11:30",
-   "end": "13:00",
-   "title": "Stats report: Intro and Discussion",
-   "note": "If you missed your practical and emailed the absence, the Week 11 mop-up code comes out this afternoon (open until Sun 11:59pm).\n1. Write the Introduction (25 min)\n2. Write the Discussion and Abstract (25 min)"
-  }
+  {"date": "2026-12-14", "start": "11:30", "end": "13:00", "title": "Stats report: set up and run the models",
+   "note": "Stats report and poster both due Thu 4pm.\n1. Open the Lab Report project on Posit Cloud, add your candidate number, click Render once (10 min)\n2. Pick one scenario and write down outcome, predictor 1, predictor 2 (10 min)\n3. Screen the data and note who you drop and why (25 min)\n4. Demographics: N, age, gender (15 min)\n5. Fit model 1, then model 2 (25 min)"},
+  {"date": "2026-12-14", "start": "14:00", "end": "15:00", "title": "Poster: finish the Background",
+   "note": "1. Write the expression part: brain areas and where in the neuron (20 min)\n2. Write the set-up sentence that points to Fig 1 (10 min)\n3. Pick your two data figures (20 min)"},
+  {"date": "2026-12-15", "start": "11:30", "end": "13:00", "title": "Stats report: assumptions, Results, Method",
+   "note": "1. Check the assumptions and keep the plots (20 min)\n2. Make the APA tables and write the Results, about 400 words (40 min)\n3. Write the Method, about 300 words (25 min)"},
+  {"date": "2026-12-15", "start": "14:00", "end": "15:00", "title": "Poster: detailed explanation",
+   "note": "1. Write the detailed explanation, about 300 words, citing Fig 2 and Fig 3 (40 min)\n2. Write the methods explainer, under 100 words (15 min)"},
+  {"date": "2026-12-16", "start": "11:30", "end": "13:00", "title": "Stats report: Introduction and Discussion",
+   "note": "1. Find 2 recent papers (2020 on) not on the reading list (20 min)\n2. Write the Introduction, about 550 words, ending with hypotheses (30 min)\n3. Write the Discussion, about 700 words, with specific limitations (40 min)"},
+  {"date": "2026-12-16", "start": "14:00", "end": "15:00", "title": "Poster: Discussion, figure, references",
+   "note": "1. Write the Discussion, about 180 words (20 min)\n2. Self-drawn figure in BioRender and short legends (25 min)\n3. References and font check, export PDF (15 min)"},
+  {"date": "2026-12-17", "start": "11:00", "end": "13:00", "title": "Final checks and submit both (4pm)",
+   "note": "1. Stats: write the Abstract, check the word count, render to HTML, submit (40 min)\n2. Poster: read it aloud at 100%, cut to 750 words, submit (30 min)\nBoth due 4pm. Then term's coursework is done."}
  ]
 }
