@@ -1,21 +1,6 @@
 {
- "week_start": "2026-12-14",
- "week_end": "2026-12-20",
- "made": "2026-12-13",
- "blocks": [
-  {"date": "2026-12-14", "start": "11:30", "end": "13:00", "title": "Stats report: set up and run the models",
-   "note": "Stats report and poster both due Thu 4pm.\n1. Open the Lab Report project on Posit Cloud, add your candidate number, click Render once (10 min)\n2. Pick one scenario and write down outcome, predictor 1, predictor 2 (10 min)\n3. Screen the data and note who you drop and why (25 min)\n4. Demographics: N, age, gender (15 min)\n5. Fit model 1, then model 2 (25 min)"},
-  {"date": "2026-12-14", "start": "14:00", "end": "15:00", "title": "Poster: finish the Background",
-   "note": "1. Write the expression part: brain areas and where in the neuron (20 min)\n2. Write the set-up sentence that points to Fig 1 (10 min)\n3. Pick your two data figures (20 min)"},
-  {"date": "2026-12-15", "start": "11:30", "end": "13:00", "title": "Stats report: assumptions, Results, Method",
-   "note": "1. Check the assumptions and keep the plots (20 min)\n2. Make the APA tables and write the Results, about 400 words (40 min)\n3. Write the Method, about 300 words (25 min)"},
-  {"date": "2026-12-15", "start": "14:00", "end": "15:00", "title": "Poster: detailed explanation",
-   "note": "1. Write the detailed explanation, about 300 words, citing Fig 2 and Fig 3 (40 min)\n2. Write the methods explainer, under 100 words (15 min)"},
-  {"date": "2026-12-16", "start": "11:30", "end": "13:00", "title": "Stats report: Introduction and Discussion",
-   "note": "1. Find 2 recent papers (2020 on) not on the reading list (20 min)\n2. Write the Introduction, about 550 words, ending with hypotheses (30 min)\n3. Write the Discussion, about 700 words, with specific limitations (40 min)"},
-  {"date": "2026-12-16", "start": "14:00", "end": "15:00", "title": "Poster: Discussion, figure, references",
-   "note": "1. Write the Discussion, about 180 words (20 min)\n2. Self-drawn figure in BioRender and short legends (25 min)\n3. References and font check, export PDF (15 min)"},
-  {"date": "2026-12-17", "start": "11:00", "end": "13:00", "title": "Final checks and submit both (4pm)",
-   "note": "1. Stats: write the Abstract, check the word count, render to HTML, submit (40 min)\n2. Poster: read it aloud at 100%, cut to 750 words, submit (30 min)\nBoth due 4pm. Then term's coursework is done."}
- ]
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "made": "2026-12-20",
+ "blocks": []
 }
